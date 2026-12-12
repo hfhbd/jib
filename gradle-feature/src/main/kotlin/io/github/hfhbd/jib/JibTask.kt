@@ -166,7 +166,7 @@ abstract class JibTask : DefaultTask() {
 
     @TaskAction
     protected fun performAction() {
-        val dependencies = details.get().zip(files.get()).map { (identifier, jar) ->
+        val dependencies = details.get().zip(files.get()).map { [identifier, jar] ->
             DependencyFileType(
                 jar = jar,
                 type = when (identifier.componentIdentifier) {
@@ -306,7 +306,7 @@ abstract class Worker : WorkAction<Worker.Params> {
         password: String?,
     ) {
         val credHelperFactory = CredentialRetrieverFactory.forImage(imageRef) {
-            when (it.level) {
+            when (it.level!!) {
                 Level.ERROR -> logger.error(it.message)
                 Level.WARN -> logger.warn(it.message)
                 Level.LIFECYCLE -> logger.lifecycle(it.message)
