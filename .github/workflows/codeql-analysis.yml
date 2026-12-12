@@ -23,7 +23,7 @@ jobs:
           build-scan-terms-of-use-agree: 'yes'
 
       - name: Initialize CodeQL
-        uses: github/codeql-action/init@v4.39.5
+        uses: github/codeql-action/init@v4.39.6
         with:
           languages: kotlin
           build-mode: manual
@@ -37,7 +37,7 @@ jobs:
           ORG_GRADLE_PROJECT_KDGPPassword: ${{ github.token }}
 
       - name: Perform CodeQL Analysis
-        uses: github/codeql-action/analyze@v4.39.5
+        uses: github/codeql-action/analyze@v4.39.6
 
   analyzeActions:
     name: Analyze Actions
@@ -50,7 +50,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
 
       - name: Initialize CodeQL
-        uses: github/codeql-action/init@v4.39.5
+        uses: github/codeql-action/init@v4.39.6
         with:
           languages: actions
           build-mode: none
@@ -58,4 +58,4 @@ jobs:
           tools: linked
 
       - name: Perform CodeQL Analysis
-        uses: github/codeql-action/analyze@v4.39.5
+        uses: github/codeql-action/analyze@v4.39.6
