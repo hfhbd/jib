@@ -13,7 +13,7 @@ Apply the plugin in each project.
 ```kotlin
 // build.gradle (.kts)
 jvmApplication {
-    mainClass.set("HelloWorld")
+    mainClass = "HelloWorld"
 
     jib {
         to {

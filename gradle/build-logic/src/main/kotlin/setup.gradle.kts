@@ -13,7 +13,7 @@ kotlin {
 }
 
 tasks.validatePlugins {
-    enableStricterValidation.set(true)
+    enableStricterValidation = true
 }
 
 testing.suites.withType(JvmTestSuite::class).configureEach {
@@ -41,26 +41,26 @@ publishing {
     }
     publications.withType<MavenPublication>().configureEach {
         pom {
-            name.set("hfhbd jib")
-            description.set("hfhbd jib")
-            url.set("https://github.com/hfhbd/jib")
+            name = "hfhbd jib"
+            description = "hfhbd jib"
+            url = "https://github.com/hfhbd/jib"
             licenses {
                 license {
-                    name.set("Apache-2.0")
-                    url.set("https://www.apache.org/licenses/LICENSE-2.0.txt")
+                    name = "Apache-2.0"
+                    url = "https://www.apache.org/licenses/LICENSE-2.0.txt"
                 }
             }
             developers {
                 developer {
-                    id.set("hfhbd")
-                    name.set("Philip Wedemann")
-                    email.set("mybztg+mavencentral@icloud.com")
+                    id = "hfhbd"
+                    name = "Philip Wedemann"
+                    email = "mybztg+mavencentral@icloud.com"
                 }
             }
             scm {
-                connection.set("scm:git://github.com/hfhbd/jib.git")
-                developerConnection.set("scm:git://github.com/hfhbd/jib.git")
-                url.set("https://github.com/hfhbd/jib")
+                connection = "scm:git://github.com/hfhbd/jib.git"
+                developerConnection = "scm:git://github.com/hfhbd/jib.git"
+                url = "https://github.com/hfhbd/jib"
             }
             distributionManagement {
                 repository {
