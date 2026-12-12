@@ -1,5 +1,5 @@
 [versions]
-kotlin = "2.4.10"
+kotlin = "2.5.0"
 
 [libraries]
 kotlin-ecosystem-plugin = { module = "org.jetbrains.ecosystem:ecosystem-plugin", version = "0.112.0" }
