@@ -14,7 +14,7 @@ dependencyResolutionManagement {
                     setUrl(
                         "https://maven.pkg.github.com/Kotlin/declarative-gradle-jetbrains-ecosystem-plugin"
                     )
-                    name = "KDGP"
+                    name = "GitHubPackages"
                     metadataSources {
                         gradleMetadata()
                     }
