@@ -2,7 +2,7 @@
 kotlin = "2.5.0"
 
 [libraries]
-kotlin-ecosystem-plugin = { module = "org.jetbrains.ecosystem:ecosystem-plugin", version = "0.112.0" }
+kotlin-ecosystem-plugin = { module = "org.jetbrains.ecosystem:ecosystem-plugin", version = "0.155.0" }
 jibCore = { module = "com.google.cloud.tools:jib-core", version = "0.28.3" }
 
 [plugins]

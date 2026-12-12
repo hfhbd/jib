@@ -105,7 +105,7 @@ public final class io/github/hfhbd/jib/JibFeature : org/gradle/api/Plugin, org/g
 
 public abstract class io/github/hfhbd/jib/JibFeature$ApplyAction : org/gradle/features/binding/ProjectFeatureApplyAction {
 	public fun <init> ()V
-	public fun apply (Lorg/gradle/features/binding/ProjectFeatureApplicationContext;Lio/github/hfhbd/jib/JibDefinition;Lio/github/hfhbd/jib/JibBuildModel;Lorg/jetbrains/kotlin/gradle/declarative/projecttypes/jvmapplication/JvmApplicationProjectType;)V
+	public fun apply (Lorg/gradle/features/binding/ProjectFeatureApplicationContext;Lio/github/hfhbd/jib/JibDefinition;Lio/github/hfhbd/jib/JibBuildModel;Lorg/jetbrains/kotlin/gradle/declarative/projecttype/JvmApplicationProjectType;)V
 	public synthetic fun apply (Lorg/gradle/features/binding/ProjectFeatureApplicationContext;Lorg/gradle/features/binding/Definition;Lorg/gradle/features/binding/BuildModel;Ljava/lang/Object;)V
 	public abstract fun getConfigurations ()Lorg/gradle/features/registration/ConfigurationRegistrar;
 	public abstract fun getDependencyFactory ()Lorg/gradle/api/artifacts/dsl/DependencyFactory;
